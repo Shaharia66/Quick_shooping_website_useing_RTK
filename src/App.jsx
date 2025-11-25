@@ -13,8 +13,6 @@ function App() {
   return (
     <>
     <div>
-    <h1>Redux ToolKit.</h1>
-    <button onClick={()=>dispatch(clearAllItem())} className="add-cart-btn removeBtn">Clear</button>
     </div>
     <BrowserRouter>
     <Header/>
